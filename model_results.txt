@@ -1,0 +1,40 @@
+============================================================
+EVENT CATEGORY CLASSIFICATION - MODEL RESULTS
+============================================================
+
+
+Logistic Regression:
+  Accuracy:  1.0000
+  F1-Score:  1.0000
+
+Classification Report:
+              precision    recall  f1-score   support
+
+    Cultural       1.00      1.00      1.00        13
+  Devotional       1.00      1.00      1.00        12
+      Sports       1.00      1.00      1.00        13
+   Technical       1.00      1.00      1.00        12
+
+    accuracy                           1.00        50
+   macro avg       1.00      1.00      1.00        50
+weighted avg       1.00      1.00      1.00        50
+
+============================================================
+
+SVM:
+  Accuracy:  1.0000
+  F1-Score:  1.0000
+
+Classification Report:
+              precision    recall  f1-score   support
+
+    Cultural       1.00      1.00      1.00        13
+  Devotional       1.00      1.00      1.00        12
+      Sports       1.00      1.00      1.00        13
+   Technical       1.00      1.00      1.00        12
+
+    accuracy                           1.00        50
+   macro avg       1.00      1.00      1.00        50
+weighted avg       1.00      1.00      1.00        50
+
+============================================================
